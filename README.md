@@ -69,10 +69,10 @@ I have worked on both public and private projects and become better undertanding
 
 ### 📖 Experiences
 - **Businden** (Private)
-  A Japanese funeral service, worked as a voluntary 
+  A Japanese funeral service, worked as a volunteer 
 
 - **Food Impact** (Private)
-  A Japanese invoice system service; OCR, worked as an internship
+  A Japanese invoice system service; OCR, worked as an intern
 ---
 
 ### 📈 GitHub Stats
