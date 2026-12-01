@@ -5,7 +5,10 @@
 🎓 **A student at American University of Phnom Penh — AUPP, major in Software Development.**  
 **➪ I love pursuing unlimited knowledge, exploring things that have caught my attention, having strong curiosity behavior, crafting ideas and deploy, seeking to grow everyday.**
 
-⚠️The link to my portfolio is not supported on Mobile due to rendering required a higher CPU 
+```text
+⚠️The link to my portfolio is not supported on Mobile due to rendering required a higher CPU
+```
+
 - **[My Portfolio --- The Moon Knows Its Orbit 🌙](https://ngovkimyou.github.io/Moon---portfolio/)**  
 <br>  
 
