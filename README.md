@@ -3,7 +3,7 @@
 ## Hi👋 I'm __Kimyoo__! 
 
 🎓 **A student at American University of Phnom Penh — AUPP, major in Software Development.**  
-**➪ I love pursuing unlimited knowledge, exploring things that have caught my attention, having strong curiosity behavior, crafting ideas and deploy, seeking to grow everyday.**
+**➪ I love pursuing unlimited knowledge, exploring things that have caught my attention, having strong curiosity, crafting ideas and deploy, seeking to grow everyday.**
 
 ```text
 ⚠️The link to my portfolio below is not supported on Mobile due to rendering required a higher CPU
