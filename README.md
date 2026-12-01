@@ -72,7 +72,7 @@ I have worked on both public and private projects and become better undertanding
   A Japanese funeral service, worked as a voluntary 
 
 - **Food Impact** (Private)
-  A Japanese invoice system service, worked as an internship
+  A Japanese invoice system service; OCR, worked as an internship
 ---
 
 ### 📈 GitHub Stats
